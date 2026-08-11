@@ -115,5 +115,5 @@ gcc Practicas/TP2_Vectores/04_El_mayor.c -o mayor
 
 - **Moreno Brizuela Matias Francisco**
 - Matricula: EISI1103 - ELSI932
-- Anio: 2022
-- Catedra: AYED
+- Año: 2022
+- Catedra: Algoritmo y Estructura de Datos
