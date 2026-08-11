@@ -1,0 +1,22 @@
+# Ejecutables
+*.exe
+*.o
+a.out
+
+# Configuracion de editor
+.vscode/
+
+# Codigo del profesor (no se sube)
+teorias_profe/
+
+# Pruebas y archivos temporales
+p/
+prueba_2.c
+prueba_sql.c
+
+# Versiones anteriores del TP integrador (solo se sube la final)
+00_tabajo_integrador.c
+01_trabajo_integrador.c
+
+# Archivo de datos generado por el programa
+Agenda_tp_integrador.txt
